@@ -203,7 +203,7 @@ export default {
     alreadyDone: 'Lo hai già completato, quindi non dà punti extra.',
     realNote: 'Audio reale del podcast.',
     mediaNote: 'Lettore simulato. Il contenuto scorre più veloce per la demo.',
-    podcastIntro: 'Interviste, cultura della pizza e le storie dietro ogni forno.',
+    podcastIntro: 'Chiacchierate, cultura della pizza e le storie dietro ogni forno.',
     lessonsOpen: 'Vedi le lezioni', lessonsClose: 'Nascondi le lezioni',
     progressLabel: 'Avanzamento della riproduzione',
   },

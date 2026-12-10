@@ -40,15 +40,15 @@ export default {
     'cur-4': { title: 'Sicurezza alimentare di base', desc: 'Igiene, allergeni e tracciabilità spiegati in modo semplice.', lessons: { 'cur-4-1': 'Igiene e manipolazione', 'cur-4-2': 'Allergeni e senza glutine' } },
   },
   podcast: {
-    tagline: 'Interviste, cultura della pizza e le storie dietro ogni forno.',
+    tagline: 'Chiacchierate, cultura della pizza e le storie dietro ogni forno.',
     episodes: {
       'pod-0': { title: 'Anteprima del podcast', guest: 'Audio reale', desc: 'Un assaggio di come suonerà il podcast della community (in spagnolo).' },
-      'pod-1': { title: 'Le origini della pizza napoletana', guest: 'Con una maestra pizzaiola', desc: 'Da Napoli al mondo: storia, tecnica e tradizione.' },
-      'pod-2': { title: 'Aprire una pizzeria con poco budget', guest: 'Con un imprenditore di Madrid', desc: 'Errori, successi e numeri reali di un primo anno.' },
-      'pod-3': { title: 'Lievito madre: pazienza e carattere', guest: 'Con un panettiere artigiano', desc: 'Come curare il tuo lievito madre e perché cambia il sapore.' },
-      'pod-4': { title: 'La pizza nelle isole', guest: 'Con pizzaioli delle Canarie', desc: 'Prodotti locali, turismo e community pizzaiola isolana.' },
-      'pod-5': { title: 'Senza glutine, senza rinunciare al gusto', guest: 'Con una nutrizionista', desc: 'Quali farine funzionano e come evitare la contaminazione.' },
-      'pod-6': { title: 'Campionati di pizza: dietro le quinte', guest: 'Con giudici e concorrenti', desc: 'Come si giudica una pizza e cosa si vive in un campionato.' },
+      'pod-1': { title: 'Le origini della pizza napoletana', guest: 'Lucía e Marco aprono la stagione', desc: 'Da Napoli al mondo: storia, tecnica e tradizione.' },
+      'pod-2': { title: 'Aprire una pizzeria con poco budget', guest: 'Marco racconta errori e successi', desc: 'Errori, successi e numeri reali di un primo anno.' },
+      'pod-3': { title: 'Lievito madre: pazienza e carattere', guest: 'Marco presenta Carmela, il suo lievito madre', desc: 'Come curare il tuo lievito madre e perché cambia il sapore.' },
+      'pod-4': { title: 'La pizza nelle isole', guest: 'Marco torna dalle Canarie', desc: 'Prodotti locali, turismo e community pizzaiola isolana.' },
+      'pod-5': { title: 'Senza glutine, senza rinunciare al gusto', guest: 'Pizza per tutti', desc: 'Quali farine funzionano e come evitare la contaminazione.' },
+      'pod-6': { title: 'Campionati di pizza: dietro le quinte', guest: 'Marco, dentro la gara', desc: 'Come si giudica una pizza e cosa si vive in un campionato.' },
     },
   },
   events: {

@@ -40,15 +40,15 @@ export default {
     'cur-4': { title: 'Basic food safety', desc: 'Hygiene, allergens and traceability explained simply.', lessons: { 'cur-4-1': 'Hygiene and handling', 'cur-4-2': 'Allergens and gluten-free' } },
   },
   podcast: {
-    tagline: 'Interviews, pizza culture and the stories behind every oven.',
+    tagline: 'Conversations, pizza culture and the stories behind every oven.',
     episodes: {
       'pod-0': { title: 'Podcast preview', guest: 'Real audio', desc: 'A taste of how the community podcast will sound (in Spanish).' },
-      'pod-1': { title: 'The origins of Neapolitan pizza', guest: 'With a master pizzaiola', desc: 'From Naples to the world: history, technique and tradition.' },
-      'pod-2': { title: 'Opening a pizzeria on a small budget', guest: 'With a Madrid entrepreneur', desc: 'Mistakes, wins and real numbers from a first year.' },
-      'pod-3': { title: 'Sourdough: patience and character', guest: 'With an artisan baker', desc: 'How to look after your starter and why it changes the flavour.' },
-      'pod-4': { title: 'Pizza on the islands', guest: 'With Canarian pizza makers', desc: 'Local produce, tourism and the island pizza community.' },
-      'pod-5': { title: 'Gluten free without losing flavour', guest: 'With a nutritionist', desc: 'Which flours work and how to avoid cross-contamination.' },
-      'pod-6': { title: 'Pizza championships: behind the scenes', guest: 'With judges and competitors', desc: 'How a pizza is judged and what a championship feels like.' },
+      'pod-1': { title: 'The origins of Neapolitan pizza', guest: 'Lucía and Marco open the season', desc: 'From Naples to the world: history, technique and tradition.' },
+      'pod-2': { title: 'Opening a pizzeria on a small budget', guest: 'Marco shares his mistakes and wins', desc: 'Mistakes, wins and real numbers from a first year.' },
+      'pod-3': { title: 'Sourdough: patience and character', guest: 'Marco introduces Carmela, his starter', desc: 'How to look after your starter and why it changes the flavour.' },
+      'pod-4': { title: 'Pizza on the islands', guest: 'Marco is back from the Canaries', desc: 'Local produce, tourism and the island pizza community.' },
+      'pod-5': { title: 'Gluten free without losing flavour', guest: 'Pizza for everyone', desc: 'Which flours work and how to avoid cross-contamination.' },
+      'pod-6': { title: 'Pizza championships: behind the scenes', guest: 'Marco, from inside the competition', desc: 'How a pizza is judged and what a championship feels like.' },
     },
   },
   events: {

@@ -204,7 +204,7 @@ export default {
     alreadyDone: 'Ya lo completaste antes, así que no suma puntos extra.',
     realNote: 'Audio real del podcast.',
     mediaNote: 'Reproductor simulado. El contenido avanza más rápido para la demo.',
-    podcastIntro: 'Entrevistas, cultura pizzera y las historias detrás de cada horno.',
+    podcastIntro: 'Conversaciones, cultura pizzera y las historias detrás de cada horno.',
     lessonsOpen: 'Ver lecciones', lessonsClose: 'Ocultar lecciones',
     progressLabel: 'Progreso de reproducción',
   },

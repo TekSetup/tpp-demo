@@ -204,7 +204,7 @@ export default {
     alreadyDone: '你之前已完成，不再额外加分。',
     realNote: '真实的播客音频。',
     mediaNote: '模拟播放器，演示时内容会加速播放。',
-    podcastIntro: '访谈、披萨文化，以及每座炉子背后的故事。',
+    podcastIntro: '对谈、披萨文化，以及每座炉子背后的故事。',
     lessonsOpen: '查看课时', lessonsClose: '收起课时',
     progressLabel: '播放进度',
   },
