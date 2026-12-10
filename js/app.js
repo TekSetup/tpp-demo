@@ -7,6 +7,7 @@ import { $, $$, icon, toast, closeAll, applyTheme, openLevelUp, esc } from './ui
 import { maybeStartTour } from './tour.js';
 import { setLang, onLangChange } from './lang.js';
 import { initPwa } from './pwa.js';
+import { initInstall, renderQr } from './install.js';
 
 import { render as welcome } from './screens/welcome.js';
 import { render as signup } from './screens/signup.js';
@@ -101,6 +102,7 @@ function applyChrome() {
   mountTabbar();
   $('#skip-link').textContent = s.skip;
   $('.device-note').textContent = s.deviceNote;
+  renderQr();
 }
 onLangChange(() => { applyChrome(); refresh(); });
 
@@ -111,3 +113,4 @@ settle();
 start($('#view'));
 
 initPwa();
+initInstall();

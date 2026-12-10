@@ -4,7 +4,7 @@
 // a test fails when they are out of date with the files on disk.
 
 // <generated>
-const VERSION = '15359c83dc3d';
+const VERSION = 'ab4109902afa';
 const FILES = [
   'assets/fonts/dancing-script-latin-500-normal.woff2',
   'assets/fonts/dancing-script-latin-600-normal.woff2',
@@ -42,6 +42,7 @@ const FILES = [
   'assets/photos/pizza-6.jpg',
   'assets/photos/pizza-66.jpg',
   'assets/photos/pizza-7.jpg',
+  'assets/qr-demo.svg',
   'css/base.css',
   'css/components.css',
   'css/fonts.css',
@@ -68,6 +69,7 @@ const FILES = [
   'js/i18n/it.js',
   'js/i18n/zh.js',
   'js/icons.js',
+  'js/install.js',
   'js/lang.js',
   'js/pwa.js',
   'js/router.js',
@@ -113,4 +115,10 @@ self.addEventListener('fetch', (e) => {
       .then((hit) => hit || (req.mode === 'navigate' ? caches.match('./') : null))
       .then((hit) => hit || fetch(req)),
   );
+});
+
+// The page asks how much of the app is saved, to show "Ready to use offline" (js/pwa.js).
+self.addEventListener('message', (e) => {
+  if (!e.data || e.data.type !== 'offline-status' || !e.ports[0]) return;
+  caches.open(CACHE).then((c) => c.keys()).then((keys) => e.ports[0].postMessage({ cached: keys.length, total: FILES.length + 1 }));
 });

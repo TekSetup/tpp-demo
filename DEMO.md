@@ -22,7 +22,9 @@ Use this path to show the client everything that matters. Start from a fresh sta
 
 ## Before a trip (China or any unreliable network)
 
-Do this on the phone you will present from, with a good connection, the day before:
+The shortest path: on a laptop, open the demo and scan the QR code next to the phone frame. On the phone a banner appears: Android, tap **Instalar**; iPhone, follow the three numbered steps it shows (Safari, Share, "Add to Home Screen"). Open the new icon once online: when it says **"Lista para usar sin conexión"** it is ready. Preview any banner with `?installui=ios`, `?installui=android` or `?installui=inapp` in the URL.
+
+In detail, on the phone you will present from, with a good connection, the day before:
 
 1. Open the demo URL in the phone's own browser (Safari on iPhone, Chrome on Android).
 2. Install it. iPhone: Share, "Add to Home Screen". Android: Chrome menu, "Install app". Profile, "Instalar la app" shows the same steps.

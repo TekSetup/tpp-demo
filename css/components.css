@@ -175,3 +175,33 @@ textarea.input { min-height: 96px; resize: vertical; }
 
 /* real photos: fill their frame, keep the layout stable while loading */
 .photo { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--color-border); }
+
+/* install banner (js/install.js): sits above the tab bar, inside the phone frame */
+.install-banner { position: absolute; left: var(--space-3); right: var(--space-3); bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); z-index: var(--z-banner); display: grid; gap: var(--space-3); padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface-raised); border: 1px solid var(--color-border); box-shadow: var(--shadow-2); animation: enter var(--dur) var(--ease); }
+.frame:has(#tabbar:not([hidden])) .install-banner { bottom: calc(var(--tabbar-h) + var(--space-3)); }
+.install-banner.is-out { opacity: 0; transform: translateY(8px); transition: opacity var(--dur-fast), transform var(--dur-fast); }
+.install-banner__head { display: flex; gap: var(--space-3); align-items: flex-start; }
+.install-banner__head img { flex: none; border-radius: var(--radius-md); }
+.install-banner__head > div { flex: 1; display: grid; gap: 2px; }
+.install-banner__head .icon-btn { margin: -10px -10px 0 0; }
+.install-banner__actions { display: flex; gap: var(--space-2); justify-content: flex-end; }
+.install-banner__step { display: flex; gap: var(--space-2); align-items: center; font: var(--text-small); }
+.install-banner__steps { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; font: var(--text-small); }
+.install-banner__steps li { display: flex; gap: var(--space-2); align-items: center; }
+.install-banner__steps svg { color: var(--color-primary); flex: none; }
+.install-banner__num { display: grid; place-items: center; flex: none; width: 22px; height: 22px; border-radius: var(--radius-pill); background: var(--color-primary-soft); color: var(--color-primary); font: var(--text-caption); }
+.install-banner__hint { display: flex; gap: var(--space-2); align-items: center; justify-content: center; font: var(--text-caption); color: var(--color-text-muted); }
+.install-banner__arrow { color: var(--color-primary); animation: nudge 1.2s var(--ease) infinite; }
+@keyframes nudge { 50% { transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) { .install-banner, .install-banner__arrow { animation: none; } }
+.status-line { color: var(--color-text-muted); }
+.status-line--ok { color: var(--color-success); }
+
+/* desktop: QR next to the phone frame to open the demo on a phone */
+.device-qr { display: none; }
+@media (min-width: 900px) {
+  .device-qr { position: fixed; right: var(--space-6); bottom: var(--space-6); display: grid; justify-items: center; gap: var(--space-2); width: 168px; padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-1); text-align: center; font: var(--text-caption); color: var(--color-text-muted); }
+  .device-qr img { border-radius: var(--radius-sm); }
+  .device-qr p { margin: 0; }
+}
+@media (display-mode: standalone) { .device-qr { display: none; } }

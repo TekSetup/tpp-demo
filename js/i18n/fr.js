@@ -284,6 +284,22 @@ export default {
     version: 'TPP Mockup · Phase 1',
   },
 
+  installer: {
+    title: 'Installez TPP sur votre téléphone',
+    text: 'Elle s’ouvre comme une app et fonctionne hors ligne.',
+    cta: 'Installer', later: 'Plus tard', close: 'Fermer',
+    androidManual: 'Ouvrez le menu ⋮ de Chrome et touchez « Installer l’application ».',
+    iosTitle: 'Ajoutez TPP à l’écran d’accueil',
+    iosSteps: ['Touchez Partager (ou ··· puis Partager)', 'Choisissez « Sur l’écran d’accueil »', 'Touchez « Ajouter »'],
+    iosHint: 'Les boutons sont dans la barre de Safari, en bas.',
+    inAppTitle: 'Ouvrez-la dans votre navigateur',
+    inAppText: 'Vous êtes dans une autre app. Pour installer TPP, ouvrez-la dans Safari (iPhone) ou Chrome (Android).',
+    copy: 'Copier le lien', copied: 'Lien copié. Collez-le dans Safari ou Chrome.',
+    preparing: 'Préparation du mode hors ligne…',
+    ready: 'Prête à l’emploi hors ligne',
+    qr: 'Scannez pour l’ouvrir sur votre téléphone',
+  },
+
   biz: {
     preview: 'Aperçu · Bientôt disponible.',
     previewNote: 'Écrans d’exemple d’une étape future, avec des données fictives.',

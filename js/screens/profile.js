@@ -4,7 +4,7 @@ import { s } from '../strings.js';
 import { navigate } from '../router.js';
 import { get, patch, setTheme, setCity, signOut, reset, demoBonus } from '../state.js';
 import { LANGS, setLang } from '../lang.js';
-import { isStandalone, canPrompt, promptInstall, onInstallChange } from '../pwa.js';
+import { isStandalone, canPrompt, promptInstall, onInstallChange, offlineState, onOfflineChange } from '../pwa.js';
 import { places } from '../../data/places.js';
 import { jobs } from '../../data/jobs.js';
 import { CITIES, DEMO_BONUS } from '../../data/config.js';
@@ -14,8 +14,11 @@ const sw = (id, label, on) => `<div class="switch-row"><b id="${id}-l">${esc(lab
 
 function installCard() {
   const t = s.profile.install;
-  if (isStandalone()) return `<p class="row">${icon('check-circle', { size: 20 })}<span>${esc(t.installed)}</span></p>`;
-  return `<p class="row small">${icon('smartphone', { size: 20 })}<span>${esc(t.text)}</span></p>
+  const off = offlineState();
+  const status = off === 'ready' ? `<p class="row small status-line status-line--ok">${icon('check-circle', { size: 18 })}<span>${esc(s.installer.ready)}</span></p>`
+    : off === 'preparing' ? `<p class="row small status-line">${icon('refresh', { size: 18 })}<span>${esc(s.installer.preparing)}</span></p>` : '';
+  if (isStandalone()) return `<p class="row">${icon('check-circle', { size: 20 })}<span>${esc(t.installed)}</span></p>${status}`;
+  return `${status}<p class="row small">${icon('smartphone', { size: 20 })}<span>${esc(t.text)}</span></p>
     ${canPrompt() ? `<button class="btn btn--primary btn--block" type="button" id="install-btn">${esc(t.cta)}</button>` : `<ul class="perk-list"><li>${icon('check', { size: 16 })}${esc(t.ios)}</li><li>${icon('check', { size: 16 })}${esc(t.android)}</li></ul>`}`;
 }
 
@@ -105,7 +108,9 @@ export function render(el) {
   bindInstall($('#install', el));
   if (!installHooked) {
     installHooked = true;   // the install prompt can arrive after Profile is on screen: repaint just that card
-    onInstallChange(() => { const box = $('#install'); if (box) { box.innerHTML = installCard(); bindInstall(box); } });
+    const repaint = () => { const box = $('#install'); if (box) { box.innerHTML = installCard(); bindInstall(box); } };
+    onInstallChange(repaint);
+    onOfflineChange(repaint);
   }
 
   $('#lang', el).addEventListener('change', (e) => setLang(e.target.value));
