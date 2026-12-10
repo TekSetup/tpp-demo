@@ -3,7 +3,7 @@
 Use this path to show the client everything that matters. Start from a fresh state (Profile, then "Restablecer datos de la demo", or open the app in a private window).
 
 1. **Welcome.** Tagline, three value points, logo. Try the language bar (ES, FR, IT, EN, 中文): everything, including the mock data, switches. Tap **Empezar** / **Start**.
-2. **Sign up.** Show that only email OR mobile is asked, with no ID document. Enter an email, tap **Enviar código**. Point out the inline error if the field is left empty.
+2. **Sign up.** Show that only email OR mobile is asked, with no ID document. Enter an email, tap **Enviar código**. Point out the inline error if the field is left empty. With **Móvil**, the country is preselected from the phone's region and the prefix shows in front of the number; typing a number that starts with +57 (or 0057) switches to that country. The country is saved with the account and shows in Profile, so we know where people sign up from.
 3. **Verify.** Enter any 6 digits (for example 123456). Then pick **Madrid** (or use "Usar mi ubicación"). Three screens after the welcome, as the brief requires.
 3b. **Guided tour.** The first time the user lands on Discover a 9-step spotlight tour explains the app. Show it, then skip it. It can be replayed from Profile.
 4. **Discover.** Search "romana", toggle chips ("Abierto ahora", "Vegana"), open **Filtros**, switch to **Mapa** and tap a pin. Change city with the selector at the top.

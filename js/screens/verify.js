@@ -25,7 +25,7 @@ export function render(el) {
   $('#form', el).addEventListener('submit', (e) => {
     e.preventDefault();
     if (!/^\d{6}$/.test(input.value)) { fieldError(input, s.verify.err); input.focus(); return; }
-    signIn({ type: flow.type, contact: flow.contact });
+    signIn({ type: flow.type, contact: flow.contact, country: flow.type === 'phone' ? flow.country : null });
     navigate('/city');
   });
 }
