@@ -5,7 +5,7 @@ import { navigate, refresh } from '../router.js';
 import { get, isAuthed, balance, levelInfo, earnedIn, spend, levelRank } from '../state.js';
 import { POINTS, LEVELS } from '../../data/config.js';
 import { rewards } from '../../data/rewards.js';
-import { $, $$, esc, icon, header, tierBadge, progressBar, photoImg, openSheet, toast, tick, fmtDate, emptyState, pointsPill, ledgerLabel } from '../ui.js';
+import { $, $$, esc, icon, header, tierBadge, progressBar, photoImg, openSheet, toast, tick, fmtDate, emptyState, ledgerLabel } from '../ui.js';
 
 let lastBalance = 0;
 const ORDER = ['review', 'eating', 'podcast', 'recipe', 'training', 'job', 'referral'];

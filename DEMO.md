@@ -2,7 +2,7 @@
 
 Use this path to show the client everything that matters. Start from a fresh state (Profile, then "Restablecer datos de la demo", or open the app in a private window).
 
-1. **Welcome.** Tagline, three value points, logo. Try the language bar (ES, IT, EN, FR): everything, including the mock data, switches. Tap **Empezar** / **Start**.
+1. **Welcome.** Tagline, three value points, logo. Try the language bar (ES, FR, IT, EN, 中文): everything, including the mock data, switches. Tap **Empezar** / **Start**.
 2. **Sign up.** Show that only email OR mobile is asked, with no ID document. Enter an email, tap **Enviar código**. Point out the inline error if the field is left empty.
 3. **Verify.** Enter any 6 digits (for example 123456). Then pick **Madrid** (or use "Usar mi ubicación"). Three screens after the welcome, as the brief requires.
 3b. **Guided tour.** The first time the user lands on Discover a 9-step spotlight tour explains the app. Show it, then skip it. It can be replayed from Profile.
@@ -17,6 +17,20 @@ Use this path to show the client everything that matters. Start from a fresh sta
 12. **Theme.** Profile, then Apariencia, then **Oscuro**. Everything switches, including the map.
 13. **Events and community.** From Discover, the green "Eventos pizzeros" card. Tap **Me apunto**. Show the Comunidad tab.
 14. **Guest mode.** Log out, choose **Explorar como invitado**, try to favorite or review. The sign-up prompt appears.
+15. **TPP Business (the vision).** Discover, last card "TPP Business" (also in Profile). Walk through the roadmap, then **Para pizzerías** (dashboard: views, favourites, reviews, chart, reply to a review, toggle a promotion) and **Proveedores** (filter by Hornos or Vending, open a product, raise the quantity, **Solicitar presupuesto**). Every screen says "Vista previa · Próximamente": it is a future stage, not Stage 1.
+16. **Installed and offline.** Show the app icon on the home screen and open it in airplane mode.
+
+## Before a trip (China or any unreliable network)
+
+Do this on the phone you will present from, with a good connection, the day before:
+
+1. Open the demo URL in the phone's own browser (Safari on iPhone, Chrome on Android).
+2. Install it. iPhone: Share, "Add to Home Screen". Android: Chrome menu, "Install app". Profile, "Instalar la app" shows the same steps.
+3. Open it **from the new home screen icon**, still online, and wait about 10 seconds. The installed app keeps its own copy of the files (on iPhone it does not share storage with Safari), so this first launch is what saves it for offline use.
+4. Turn on airplane mode, close the app completely and open it again from the icon. If it opens, it will work anywhere.
+5. Inside the installed app, pick the language in Profile (简体中文 for a Chinese audience) and reset the demo data so it starts clean.
+
+`*.vercel.app` and Google services are often blocked in mainland China, so do not rely on opening the link there for the first time. The Chinese translation is a draft: a native speaker should review it before it is shown widely.
 
 ## Known simplifications (say these out loud in the demo)
 

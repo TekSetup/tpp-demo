@@ -5,7 +5,7 @@ import { navigate } from '../router.js';
 import { isAuthed, isCompleted, markCompleted, earn, earnedIn } from '../state.js';
 import { POINTS, DEMO_PLAYER_SECONDS } from '../../data/config.js';
 import { recipes, courses, podcast } from '../../data/content.js';
-import { $, $$, esc, icon, header, photoImg, progressBar, openSheet, requireAuth, notifyEarn, toast } from '../ui.js';
+import { $, $$, esc, icon, header, photoImg, progressBar, openSheet, requireAuth, notifyEarn } from '../ui.js';
 
 const TABS = { recipes: 'recipe', courses: 'training', podcast: 'podcast' };
 
@@ -87,7 +87,7 @@ function openPlayer({ item, kind, cat, photo }, onDone) {
       <button class="btn btn--text btn--block" type="button" id="skip">${esc(t.skip)}</button>
       <p class="caption muted center">${esc(t.mediaNote)}</p></div>`,
     onClose: () => clearInterval(timer),
-    onMount: (sh, close) => {
+    onMount: (sh) => {
       const fill = $('.progress__fill', sh), bar = $('.progress', sh), pp = $('#pp', sh), state = $('#pstate', sh);
       const setPlaying = (on) => {
         playing = on;

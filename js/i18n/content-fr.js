@@ -73,4 +73,16 @@ export default {
     'rw-5': { title: 'Entrée au PizzaFest', desc: 'Entrée générale avec dégustation incluse.' },
     'rw-6': { title: 'Dîner pour deux', desc: 'Menu dégustation pour deux personnes. Niveau Or uniquement.' },
   },
+  products: {
+    'p-1': { name: 'Four à bois napolitain Ø 120 cm', desc: 'Voûte en briques réfractaires et sole en biscotto. Atteint 485 °C et cuit une pizza en 90 secondes.', specs: ['Capacité : 6 pizzas de 30 cm', 'Température maximale : 485 °C', 'Poids : 1 800 kg', 'Montage inclus en Espagne continentale'] },
+    'p-2': { name: 'Four électrique à 2 chambres', desc: 'Deux chambres indépendantes avec pierre réfractaire. Idéal pour les locaux sans conduit de fumée.', specs: ['Capacité : 2 × 4 pizzas de 30 cm', 'Jusqu’à 500 °C', 'Triphasé 400 V, 12 kW', 'Certifié CE'] },
+    'p-3': { name: 'Four à gaz à sole tournante', desc: 'La sole tourne seule pour une cuisson homogène sans déplacer la pizza avec la pelle.', specs: ['Capacité : 5 pizzas de 30 cm', 'Gaz naturel ou propane', 'Consommation : 3,2 kg/h', 'Certifié CE'] },
+    'p-4': { name: 'Boîte à pizza kraft 33 cm', desc: 'Carton micro-cannelure avec aération latérale et votre logo imprimé en une couleur.', specs: ['Dimensions : 33 × 33 × 4 cm', 'Logo personnalisé dès 2 000 unités', 'Carton recyclé', 'Livrée à plat'] },
+    'p-5': { name: 'Boîte compostable en canne à sucre 40 cm', desc: 'Fabriquée à partir de bagasse. Résiste à l’humidité sans plastique ni carton pelliculé.', specs: ['Dimensions : 40 × 40 × 4,5 cm', 'Compostable en 90 jours', 'Sans plastique', 'Peut aller au four pour réchauffer'] },
+    'p-6': { name: 'Farine type 00 pour pizza napolitaine', desc: 'Farine de force moyenne pour des fermentations de 24 à 48 heures. Pâte élastique et bord alvéolé.', specs: ['Sac de 25 kg', 'Force : W 280–300', 'Protéines : 12,5 %', 'À consommer de préférence sous 12 mois'] },
+    'p-7': { name: 'Tomates pelées San Marzano AOP', desc: 'Tomates de l’Agro Sarnese-Nocerino, pelées et conditionnées dans leur jus.', specs: ['Carton de 6 boîtes de 2,5 kg', 'Appellation d’origine protégée', 'Sans conservateurs', 'Récolte 2026'] },
+    'p-8': { name: 'Distributeur automatique de pizza 24 h/24', desc: 'Pétrit, garnit et cuit une pizza en 3 minutes. Pour gares, campus et hôtels.', specs: ['Capacité : 100 pizzas par chargement', 'Four infrarouge intégré', 'Paiement par carte, mobile et espèces', 'Suivi à distance des ventes et du stock'] },
+    'p-9': { name: 'Pétrin à spirale 20 kg', desc: 'Spirale et cuve en inox, avec deux vitesses et minuterie.', specs: ['Capacité de pâte : 20 kg', 'Deux vitesses', 'Monophasé 230 V', 'Certifié CE'] },
+    'p-10': { name: 'Pelle perforée en aluminium 33 cm', desc: 'Les perforations éliminent l’excès de farine avant la cuisson. Légère, avec un long manche.', specs: ['Pelle de 33 cm', 'Manche de 150 cm', 'Aluminium anodisé', 'Poids : 900 g'] },
+  },
 };

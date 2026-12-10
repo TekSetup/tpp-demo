@@ -3,7 +3,7 @@
 
 import { s } from './strings.js';
 import { get, patch } from './state.js';
-import { $, $$, esc, icon } from './ui.js';
+import { $, $$, esc } from './ui.js';
 
 let active = false;
 export const isTourActive = () => active;

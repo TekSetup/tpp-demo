@@ -37,7 +37,7 @@ export function stars(rating, size = 14) {
 }
 
 export function ratingRow(rating, count) {
-  return `<span class="rating" role="img" aria-label="${esc(s.common.ratingOf(rating))}${count != null ? `, ${esc(s.common.reviewsN(count))}` : ''}">${stars(rating)}<b>${rating.toLocaleString(s.locale, { minimumFractionDigits: 1 })}</b>${count != null ? `<span class="muted">(${count.toLocaleString(s.locale)})</span>` : ''}</span>`;
+  return `<span class="rating" role="img" aria-label="${esc(s.common.ratingOf(rating))}${count !== undefined ? `, ${esc(s.common.reviewsN(count))}` : ''}">${stars(rating)}<b>${rating.toLocaleString(s.locale, { minimumFractionDigits: 1 })}</b>${count !== undefined ? `<span class="muted">(${count.toLocaleString(s.locale)})</span>` : ''}</span>`;
 }
 
 export const pointsPill = (n, { sign = true } = {}) => `<span class="pts-pill">${icon('slice', { size: 14 })}${sign && n > 0 ? '+' : ''}${n.toLocaleString(s.locale)}</span>`;
