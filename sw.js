@@ -4,7 +4,7 @@
 // a test fails when they are out of date with the files on disk.
 
 // <generated>
-const VERSION = '4e6efcf56c73';
+const VERSION = '45bdf791c0d9';
 const FILES = [
   'assets/audio/podcast-piloto.mp3',
   'assets/fonts/fraunces-latin-full-italic.woff2',
