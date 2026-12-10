@@ -6,7 +6,7 @@
 | Schematic city map | Hand-written SVG in `js/screens/home.js` | Project-owned |
 | Icons | Hand-written inline SVG in `js/icons.js`, in the style of Lucide (stroke 1.75). The `slice` icon is custom | Lucide is ISC licensed; shapes here are redrawn for this project |
 | Logo | `assets/logo/logo-color.png`, a transparent cut-out of the client's full-color logo, wired in `logo()` in `js/ui.js` | Client trademark, used with permission for this demo |
-| Fonts | Fraunces, Inter and Dancing Script, self-hosted in `assets/fonts/` (latin subset, from the Fontsource npm packages). License texts: `assets/fonts/OFL-*.txt` | SIL Open Font License 1.1 |
+| Fonts | Fraunces and Inter, self-hosted in `assets/fonts/` (latin subset, from the Fontsource npm packages). License texts: `assets/fonts/OFL-*.txt` | SIL Open Font License 1.1 |
 | App icons | `assets/logo/icon-*.png` and `apple-touch-icon.png`, generated from `logo-color.png` on the cream background | Client trademark, used with permission for this demo |
 
 Add one row per image with source, author and license when a photo is added or replaced.
