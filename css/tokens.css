@@ -59,7 +59,7 @@
   --dur-fast: 150ms; --dur: 250ms; --dur-slow: 600ms;
 
   /* layers */
-  --z-sticky: 10; --z-tabbar: 20; --z-modal: 40; --z-toast: 100;
+  --z-sticky: 10; --z-tabbar: 20; --z-banner: 30; --z-modal: 40; --z-toast: 100;
   --tabbar-h: 64px;
 }
 

@@ -285,6 +285,22 @@ export default {
     version: 'TPP 原型 · 第一阶段',
   },
 
+  installer: {
+    title: '将 TPP 安装到手机',
+    text: '像应用一样打开，离线也能使用。',
+    cta: '安装', later: '以后再说', close: '关闭',
+    androidManual: '打开 Chrome 的 ⋮ 菜单，点击“安装应用”。',
+    iosTitle: '将 TPP 添加到主屏幕',
+    iosSteps: ['点击“分享”（或先点 ···，再点“分享”）', '选择“添加到主屏幕”', '点击“添加”'],
+    iosHint: '按钮位于 Safari 底部的工具栏。',
+    inAppTitle: '请在浏览器中打开',
+    inAppText: '你正在其他应用内浏览。要安装 TPP，请在 Safari（iPhone）或 Chrome（Android）中打开。',
+    copy: '复制链接', copied: '链接已复制，请粘贴到 Safari 或 Chrome。',
+    preparing: '正在准备离线模式……',
+    ready: '已可离线使用',
+    qr: '扫码在手机上打开',
+  },
+
   biz: {
     preview: '预览 · 即将推出。',
     previewNote: '未来阶段的示例页面，数据均为虚构。',

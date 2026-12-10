@@ -30,7 +30,8 @@ js/
   ui.js               icons, logo, sheets, toasts, forms helpers, points feedback
   strings.js          live copy object, updated in place when the language changes
   lang.js             setLang(): swaps dictionary + localized mock data (es, it, en, fr, zh)
-  pwa.js              service worker registration and the install prompt
+  pwa.js              service worker registration, install prompt, offline status
+  install.js          install banner per platform, "ready offline" toast, desktop QR
   tour.js             first-run guided tour (spotlight + coach card)
   i18n/               es.js, en.js, it.js, fr.js, zh.js (UI copy) and content-*.js (translated mock data)
   icons.js            inline SVG icons
@@ -67,7 +68,7 @@ manifest.webmanifest  installable app (name, icons, colors)
 - **Caps** are lifetime per category. Pending (unvalidated) referral points count against the cap.
 - **Placeholders:** values marked `PLACEHOLDER` in `data/config.js` and the logo are awaiting client confirmation (see the private project brief).
 - **No network requests at all:** photos (CC0, `assets/photos/`), fonts (`assets/fonts/`) and the schematic SVG map are local. This matters in China, where Google Fonts is blocked.
-- **Offline and installable (PWA):** `sw.js` precaches every file on the first visit, so after opening the demo once it works in airplane mode or where the host is blocked. Profile, "Instalar la app", explains how to add it to the home screen. The worker is not registered on `localhost` (so edits are never stale); add `?sw` to the URL to test it locally.
+- **Offline and installable (PWA):** `sw.js` precaches every file on the first visit, so after opening the demo once it works in airplane mode or where the host is blocked. On phones a banner offers the shortest install path for the platform (one button on Android, guided steps on iPhone, "open in your browser" inside Instagram or WhatsApp); dismissed, it comes back the next day. The installed app confirms "Lista para usar sin conexión" once every file is saved. On desktop a QR code (`assets/qr-demo.svg`, made by `npm run qr`) opens the public demo on a phone. The worker is not registered on `localhost` (so edits are never stale); add `?sw` to the URL to test it locally.
 - **TPP Business** (`#/business`, from Discover or Profile) is a clearly labelled preview of a future stage: a pizzería dashboard and a supplier catalog with a simulated quote request. It earns no points.
 - **Chinese (简体中文)** is a draft translation for the China presentation. Have a native speaker review it before any public use.
 
