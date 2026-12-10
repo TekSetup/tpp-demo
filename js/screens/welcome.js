@@ -18,7 +18,7 @@ export function render(el) {
       </div>
       <div class="welcome__hero">
         <div class="welcome__logo">${logo(224)}</div>
-        <h1 class="welcome__title">${s.welcome.title.map((t) => `<span>${esc(t)}</span>`).join(' ')}</h1>
+        <h1 class="welcome__title">${s.welcome.title.map((t) => `<span>${esc(t).replace(/pizza/gi, (w) => `<b class="welcome__pizza">${w}</b>`)}</span>`).join(' ')}</h1>
         <p class="welcome__sub">${esc(s.welcome.sub)}</p>
       </div>
       <ul class="perks">
