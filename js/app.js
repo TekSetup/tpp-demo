@@ -8,6 +8,7 @@ import { maybeStartTour } from './tour.js';
 import { setLang, onLangChange } from './lang.js';
 import { initPwa } from './pwa.js';
 import { initInstall, renderQr } from './install.js';
+import { showSplash } from './splash.js';
 
 import { render as welcome } from './screens/welcome.js';
 import { render as signup } from './screens/signup.js';
@@ -114,3 +115,4 @@ start($('#view'));
 
 initPwa();
 initInstall();
+showSplash();

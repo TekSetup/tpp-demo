@@ -4,8 +4,9 @@
 // a test fails when they are out of date with the files on disk.
 
 // <generated>
-const VERSION = '95a4dd90427a';
+const VERSION = '4e6efcf56c73';
 const FILES = [
+  'assets/audio/podcast-piloto.mp3',
   'assets/fonts/fraunces-latin-full-italic.woff2',
   'assets/fonts/fraunces-latin-full-normal.woff2',
   'assets/fonts/inter-latin-wght-normal.woff2',
@@ -84,6 +85,7 @@ const FILES = [
   'js/screens/signup.js',
   'js/screens/verify.js',
   'js/screens/welcome.js',
+  'js/splash.js',
   'js/state.js',
   'js/strings.js',
   'js/tour.js',
@@ -111,9 +113,23 @@ self.addEventListener('fetch', (e) => {
   e.respondWith(
     caches.match(req, { ignoreSearch: req.mode === 'navigate' })
       .then((hit) => hit || (req.mode === 'navigate' ? caches.match('./') : null))
-      .then((hit) => hit || fetch(req)),
+      .then((hit) => (hit ? ranged(req, hit) : fetch(req))),
   );
 });
+
+// Audio players ask for byte ranges (to seek); Safari needs a 206 answer or it will not play offline.
+async function ranged(req, res) {
+  const range = req.headers.get('range');
+  if (!range) return res;
+  const buf = await res.arrayBuffer();
+  const [, a, b] = /bytes=(\d*)-(\d*)/.exec(range) || [];
+  const start = a ? Number(a) : 0;
+  const end = b ? Math.min(Number(b), buf.byteLength - 1) : buf.byteLength - 1;
+  return new Response(buf.slice(start, end + 1), {
+    status: 206,
+    headers: { 'Content-Type': res.headers.get('Content-Type') || 'application/octet-stream', 'Content-Range': `bytes ${start}-${end}/${buf.byteLength}`, 'Content-Length': String(end - start + 1), 'Accept-Ranges': 'bytes' },
+  });
+}
 
 // The page asks how much of the app is saved, to show "Ready to use offline" (js/pwa.js).
 self.addEventListener('message', (e) => {

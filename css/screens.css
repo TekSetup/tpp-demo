@@ -222,3 +222,10 @@
 .stepper output { min-width: 4ch; text-align: center; font: 600 1.125rem/1.5rem var(--font-ui); }
 .biz-total { font: var(--text-h2); }
 .biz-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+
+/* splash on app launch (js/splash.js): logo and tagline over the whole frame for a moment */
+.splash { position: absolute; inset: 0; z-index: var(--z-toast); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-5); padding: var(--space-6); background: var(--color-bg); text-align: center; animation: enter var(--dur) var(--ease); }
+.splash__logo { width: 220px; }
+.splash__logo .logo { width: 100%; height: auto; }
+.splash.is-out { opacity: 0; transition: opacity 400ms var(--ease); }
+@media (prefers-reduced-motion: reduce) { .splash { animation: none; } }

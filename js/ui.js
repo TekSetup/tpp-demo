@@ -194,6 +194,11 @@ export function field({ id, label, type = 'text', ph = '', help = '', attrs = ''
 export function applyTheme(theme) {
   const root = document.documentElement;
   if (theme === 'light' || theme === 'dark') root.dataset.theme = theme; else delete root.dataset.theme;
+  // Phone status and navigation bars follow the app background, also when the user forces a theme.
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
+    const scheme = m.media.includes('dark') ? 'dark' : 'light';
+    m.content = (theme === 'light' || theme === 'dark' ? theme : scheme) === 'dark' ? '#1C120D' : '#FFF6E9';
+  });
 }
 
 export function progressBar(pct, { color = 'secondary', label = '' } = {}) {

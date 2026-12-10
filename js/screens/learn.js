@@ -30,7 +30,7 @@ export function render(el, { query }) {
 
   const podcastList = () => `<div class="podcast-head">${icon('headphones', { size: 32 })}<div><h2 class="h2">${esc(podcast.name)}</h2><p class="small">${esc(t.podcastIntro)}</p></div></div>
     <ul class="list-plain">${podcast.episodes.map((e) => `<li><button class="media-row" type="button" data-play="${e.id}"><span class="media-row__play media-row__play--solid">${icon('play', { size: 18, fill: true })}</span>
-      <span class="media-row__main"><b>${esc(e.title)}</b><span class="muted small">${esc(e.guest)} · ${esc(t.minutes(e.minutes))}</span>${doneMark(e.id)}</span></button></li>`).join('')}</ul>`;
+      <span class="media-row__main"><b>${esc(e.title)}</b><span class="muted small">${esc(e.guest)} · ${esc(e.seconds ? `0:${String(e.seconds).padStart(2, '0')}` : t.minutes(e.minutes))}</span>${doneMark(e.id)}</span></button></li>`).join('')}</ul>`;
 
   el.innerHTML = `
     ${header({ title: t.title })}
@@ -73,6 +73,8 @@ export function render(el, { query }) {
 function openPlayer({ item, kind, cat, photo }, onDone) {
   const t = s.learn;
   let pct = 0, timer = null, playing = false;
+  // Episodes with a src play the real file; the rest simulate playback at demo speed.
+  const audio = item.src ? new Audio(item.src) : null;
   const stage = kind === 'video'
     ? `<div class="player__stage">${photoImg(photo)}</div>`
     : `<div class="player__stage player__stage--audio" aria-hidden="true">${Array.from({ length: 28 }, (_, i) => `<i style="--h:${20 + Math.abs(Math.sin(i * 1.7)) * 70}%"></i>`).join('')}</div>`;
@@ -85,8 +87,8 @@ function openPlayer({ item, kind, cat, photo }, onDone) {
         <button class="play-btn" type="button" id="pp" aria-label="${esc(t.play)}">${icon('play', { size: 28, fill: true })}</button>
       </div>
       <button class="btn btn--text btn--block" type="button" id="skip">${esc(t.skip)}</button>
-      <p class="caption muted center">${esc(t.mediaNote)}</p></div>`,
-    onClose: () => clearInterval(timer),
+      <p class="caption muted center">${esc(item.src ? t.realNote : t.mediaNote)}</p></div>`,
+    onClose: () => { clearInterval(timer); if (audio) audio.pause(); },
     onMount: (sh) => {
       const fill = $('.progress__fill', sh), bar = $('.progress', sh), pp = $('#pp', sh), state = $('#pstate', sh);
       const setPlaying = (on) => {
@@ -107,10 +109,16 @@ function openPlayer({ item, kind, cat, photo }, onDone) {
       const play = () => {
         if (pct >= 100) pct = 0;
         setPlaying(true); state.textContent = t.playing;
+        if (audio) { if (audio.ended) audio.currentTime = 0; audio.play().catch(() => { setPlaying(false); state.textContent = t.ready; }); return; }
         timer = setInterval(() => { pct = Math.min(100, pct + 100 / (DEMO_PLAYER_SECONDS * 5)); paint(); if (pct >= 100) finish(); }, 200);
       };
-      pp.addEventListener('click', () => { if (playing) { clearInterval(timer); setPlaying(false); state.textContent = t.ready; } else play(); });
-      $('#skip', sh).addEventListener('click', finish);
+      const pause = () => { if (audio) audio.pause(); else clearInterval(timer); setPlaying(false); state.textContent = t.ready; };
+      if (audio) {
+        audio.addEventListener('timeupdate', () => { if (audio.duration) { pct = Math.min(100, (audio.currentTime / audio.duration) * 100); paint(); } });
+        audio.addEventListener('ended', finish);
+      }
+      pp.addEventListener('click', () => (playing ? pause() : play()));
+      $('#skip', sh).addEventListener('click', () => { if (audio) audio.pause(); finish(); });
     },
   });
 }
