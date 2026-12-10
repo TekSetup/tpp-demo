@@ -4,6 +4,9 @@ import { s } from '../strings.js';
 import { navigate } from '../router.js';
 import { get, patch, setTheme, setCity, signOut, reset, demoBonus } from '../state.js';
 import { LANGS, setLang } from '../lang.js';
+import { flagEmoji } from '../../data/countries.js';
+
+const countryName = (code) => { try { return new Intl.DisplayNames([s.lang], { type: 'region' }).of(code); } catch { return code; } };
 import { isStandalone, canPrompt, promptInstall, onInstallChange, offlineState, onOfflineChange } from '../pwa.js';
 import { places } from '../../data/places.js';
 import { jobs } from '../../data/jobs.js';
@@ -47,7 +50,7 @@ export function render(el) {
         <form id="pf" class="stack" novalidate>
           <div class="field"><label class="label" for="pname">${esc(t.name)}</label><input class="input" id="pname" value="${esc(name)}" placeholder="${esc(t.nameDefault)}" autocomplete="name"></div>
           <div class="field"><label class="label" for="pcity">${esc(t.city)}</label><select class="input" id="pcity">${CITIES.map((c) => `<option value="${c}" ${st.city === c ? 'selected' : ''}>${esc(s.cities[c])}</option>`).join('')}</select></div>
-          <p class="muted small">${icon(st.user.type === 'email' ? 'mail' : 'phone', { size: 16 })} ${esc(t.contact)}: ${esc(st.user.contact)}</p>
+          <p class="muted small">${icon(st.user.type === 'email' ? 'mail' : 'phone', { size: 16 })} ${esc(t.contact)}: ${esc(st.user.contact)}${st.user.country ? ` · ${flagEmoji(st.user.country)} ${esc(countryName(st.user.country))}` : ''}</p>
           <button class="btn btn--primary btn--block" type="submit">${esc(s.common.save)}</button>
         </form>
       </section>` : emptyState({ title: t.guest.title, text: t.guest.text, cta: t.guest.cta, action: 'data-nav="/signup"' })}

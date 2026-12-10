@@ -30,13 +30,14 @@ export function patch(fn) { fn(st); save(); }
 export function reset() { st = fresh(); try { localStorage.removeItem(KEY); } catch { /* ignore */ } }
 
 // Signup flow data that must not persist (contact being verified).
-export const flow = { type: 'email', contact: '' };
+export const flow = { type: 'email', contact: '', country: '', national: '' };
 
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
 // ---------- session ----------
 export const isAuthed = () => !!st.user;
-export function signIn({ type, contact }) { patch((s) => { s.user = { type, contact, name: '', createdAt: Date.now() }; s.guest = false; }); }
+// country: ISO code of the phone prefix (where the person signs up from); null for email signups.
+export function signIn({ type, contact, country = null }) { patch((s) => { s.user = { type, contact, country, name: '', createdAt: Date.now() }; s.guest = false; }); }
 export function continueAsGuest() { patch((s) => { s.guest = true; }); }
 export function signOut() { patch((s) => { s.user = null; s.guest = false; }); }
 

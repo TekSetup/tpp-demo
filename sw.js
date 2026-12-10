@@ -4,7 +4,7 @@
 // a test fails when they are out of date with the files on disk.
 
 // <generated>
-const VERSION = '369d38576aef';
+const VERSION = '5de15102e6fd';
 const FILES = [
   'assets/audio/podcast-piloto.mp3',
   'assets/fonts/fraunces-latin-full-italic.woff2',
@@ -50,6 +50,7 @@ const FILES = [
   'data/business.js',
   'data/config.js',
   'data/content.js',
+  'data/countries.js',
   'data/events.js',
   'data/jobs.js',
   'data/photos.js',
