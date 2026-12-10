@@ -78,7 +78,7 @@ textarea.input { min-height: 96px; resize: vertical; }
 .chip--radio input { position: absolute; opacity: 0; inset: 0; }
 .chip--radio:has(input:focus-visible) { outline: 3px solid var(--color-info); outline-offset: 2px; }
 .tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.tag { display: inline-flex; padding: 2px 10px; border-radius: var(--radius-pill); background: var(--color-border); font: var(--text-caption); }
+.tag { display: inline-flex; padding: 2px 10px; border-radius: var(--radius-pill); background: var(--color-crust-soft); color: var(--color-text); font: var(--text-caption); }
 .status { display: inline-flex; align-items: center; gap: 4px; padding: 2px 10px; border-radius: var(--radius-pill); font: var(--text-caption); }
 .status--ok { background: var(--color-secondary-soft); color: var(--color-success); }
 .status--off { background: var(--color-border); color: var(--color-text-muted); }

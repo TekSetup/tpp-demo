@@ -4,10 +4,8 @@
 // a test fails when they are out of date with the files on disk.
 
 // <generated>
-const VERSION = 'ab4109902afa';
+const VERSION = '6e997027691b';
 const FILES = [
-  'assets/fonts/dancing-script-latin-500-normal.woff2',
-  'assets/fonts/dancing-script-latin-600-normal.woff2',
   'assets/fonts/fraunces-latin-full-italic.woff2',
   'assets/fonts/fraunces-latin-full-normal.woff2',
   'assets/fonts/inter-latin-wght-normal.woff2',
