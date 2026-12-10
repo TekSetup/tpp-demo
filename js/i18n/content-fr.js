@@ -40,15 +40,15 @@ export default {
     'cur-4': { title: 'Sécurité alimentaire de base', desc: 'Hygiène, allergènes et traçabilité expliqués simplement.', lessons: { 'cur-4-1': 'Hygiène et manipulation', 'cur-4-2': 'Allergènes et sans gluten' } },
   },
   podcast: {
-    tagline: 'Interviews, culture pizza et les histoires derrière chaque four.',
+    tagline: 'Conversations, culture pizza et les histoires derrière chaque four.',
     episodes: {
       'pod-0': { title: 'Avant-première du podcast', guest: 'Audio réel', desc: 'Un avant-goût du podcast de la communauté (en espagnol).' },
-      'pod-1': { title: 'Les origines de la pizza napolitaine', guest: 'Avec une maîtresse pizzaiola', desc: 'De Naples au monde : histoire, technique et tradition.' },
-      'pod-2': { title: 'Ouvrir une pizzeria avec un petit budget', guest: 'Avec un entrepreneur madrilène', desc: 'Erreurs, réussites et chiffres réels d’une première année.' },
-      'pod-3': { title: 'Levain : patience et caractère', guest: 'Avec un boulanger artisan', desc: 'Comment prendre soin de ton levain et pourquoi il change le goût.' },
-      'pod-4': { title: 'La pizza sur les îles', guest: 'Avec des pizzaiolos des Canaries', desc: 'Produits locaux, tourisme et communauté pizza insulaire.' },
-      'pod-5': { title: 'Sans gluten, sans renoncer au goût', guest: 'Avec une nutritionniste', desc: 'Quelles farines fonctionnent et comment éviter la contamination croisée.' },
-      'pod-6': { title: 'Championnats de pizza : les coulisses', guest: 'Avec des juges et des concurrents', desc: 'Comment on juge une pizza et ce qu’on vit lors d’un championnat.' },
+      'pod-1': { title: 'Les origines de la pizza napolitaine', guest: 'Lucía et Marco ouvrent la saison', desc: 'De Naples au monde : histoire, technique et tradition.' },
+      'pod-2': { title: 'Ouvrir une pizzeria avec un petit budget', guest: 'Marco raconte ses erreurs et ses réussites', desc: 'Erreurs, réussites et chiffres réels d’une première année.' },
+      'pod-3': { title: 'Levain : patience et caractère', guest: 'Marco présente Carmela, son levain', desc: 'Comment prendre soin de ton levain et pourquoi il change le goût.' },
+      'pod-4': { title: 'La pizza sur les îles', guest: 'Marco revient des Canaries', desc: 'Produits locaux, tourisme et communauté pizza insulaire.' },
+      'pod-5': { title: 'Sans gluten, sans renoncer au goût', guest: 'La pizza pour tous', desc: 'Quelles farines fonctionnent et comment éviter la contamination croisée.' },
+      'pod-6': { title: 'Championnats de pizza : les coulisses', guest: 'Marco, au cœur de la compétition', desc: 'Comment on juge une pizza et ce qu’on vit lors d’un championnat.' },
     },
   },
   events: {
