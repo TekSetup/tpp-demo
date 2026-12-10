@@ -43,7 +43,7 @@ export default {
     tagline: 'Chiacchierate, cultura della pizza e le storie dietro ogni forno.',
     episodes: {
       'pod-0': { title: 'Anteprima del podcast', guest: 'Audio reale', desc: 'Un assaggio di come suonerà il podcast della community (in spagnolo).' },
-      'pod-1': { title: 'Le origini della pizza napoletana', guest: 'Lucía e Marco aprono la stagione', desc: 'Da Napoli al mondo: storia, tecnica e tradizione.' },
+      'pod-1': { title: 'La pizza non è una sola: è un mondo', guest: 'Lucía e Marco aprono la stagione', desc: 'Da Napoli al mondo: storia, tecnica e tradizione.' },
       'pod-2': { title: 'Aprire una pizzeria con poco budget', guest: 'Marco racconta errori e successi', desc: 'Errori, successi e numeri reali di un primo anno.' },
       'pod-3': { title: 'Lievito madre: pazienza e carattere', guest: 'Marco presenta Carmela, il suo lievito madre', desc: 'Come curare il tuo lievito madre e perché cambia il sapore.' },
       'pod-4': { title: 'La pizza nelle isole', guest: 'Marco torna dalle Canarie', desc: 'Prodotti locali, turismo e community pizzaiola isolana.' },

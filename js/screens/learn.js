@@ -30,7 +30,7 @@ export function render(el, { query }) {
 
   const podcastList = () => `<div class="podcast-head">${icon('headphones', { size: 32 })}<div><h2 class="h2">${esc(podcast.name)}</h2><p class="small">${esc(t.podcastIntro)}</p></div></div>
     <ul class="list-plain">${podcast.episodes.map((e) => `<li><button class="media-row" type="button" data-play="${e.id}"><span class="media-row__play media-row__play--solid">${icon('play', { size: 18, fill: true })}</span>
-      <span class="media-row__main"><b>${esc(e.title)}</b><span class="muted small">${esc(e.guest)} · ${esc(e.seconds ? `0:${String(e.seconds).padStart(2, '0')}` : t.minutes(e.minutes))}</span>${doneMark(e.id)}</span></button></li>`).join('')}</ul>`;
+      <span class="media-row__main"><b>${esc(e.title)}</b><span class="muted small">${esc(e.guest)} · ${esc(e.seconds ? `${Math.floor(e.seconds / 60)}:${String(e.seconds % 60).padStart(2, '0')}` : t.minutes(e.minutes))}</span>${doneMark(e.id)}</span></button></li>`).join('')}</ul>`;
 
   el.innerHTML = `
     ${header({ title: t.title })}

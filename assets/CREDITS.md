@@ -9,6 +9,7 @@
 | Fonts | Fraunces and Inter, self-hosted in `assets/fonts/` (latin subset, from the Fontsource npm packages). License texts: `assets/fonts/OFL-*.txt` | SIL Open Font License 1.1 |
 | App icons | `assets/logo/icon-*.png` and `apple-touch-icon.png`, generated from `logo-color.png` on the cream background | Client trademark, used with permission for this demo |
 | Podcast preview | `assets/audio/podcast-piloto.mp3` (27 s), the first episode in Aprender, Podcast | Supplied by the client for this demo |
+| Podcast episodes | `assets/audio/ep01…ep06-*.m4a` (5–7 min each), produced by the client with Google NotebookLM from our scripts | Supplied by the client for this demo |
 
 Add one row per image with source, author and license when a photo is added or replaced.
 

@@ -44,7 +44,7 @@ export default {
     tagline: '对谈、披萨文化，以及每座炉子背后的故事。',
     episodes: {
       'pod-0': { title: '播客预告', guest: '真实音频', desc: '抢先听听社区播客的样子（西班牙语）。' },
-      'pod-1': { title: '那不勒斯披萨的起源', guest: 'Lucía 和 Marco 开启新一季', desc: '从那不勒斯走向世界：历史、技艺与传统。' },
+      'pod-1': { title: '披萨不止一种：它是一个世界', guest: 'Lucía 和 Marco 开启新一季', desc: '从那不勒斯走向世界：历史、技艺与传统。' },
       'pod-2': { title: '小预算开披萨店', guest: 'Marco 讲述他的失误与收获', desc: '第一年的错误、成功和真实数据。' },
       'pod-3': { title: '酸面种：耐心与个性', guest: 'Marco 介绍他的酸面种 Carmela', desc: '如何照顾你的面种，以及它为什么会改变风味。' },
       'pod-4': { title: '海岛上的披萨', guest: 'Marco 从加那利群岛归来', desc: '本地食材、旅游业和海岛披萨社区。' },

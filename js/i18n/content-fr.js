@@ -43,7 +43,7 @@ export default {
     tagline: 'Conversations, culture pizza et les histoires derrière chaque four.',
     episodes: {
       'pod-0': { title: 'Avant-première du podcast', guest: 'Audio réel', desc: 'Un avant-goût du podcast de la communauté (en espagnol).' },
-      'pod-1': { title: 'Les origines de la pizza napolitaine', guest: 'Lucía et Marco ouvrent la saison', desc: 'De Naples au monde : histoire, technique et tradition.' },
+      'pod-1': { title: 'La pizza n’est pas unique : c’est un monde', guest: 'Lucía et Marco ouvrent la saison', desc: 'De Naples au monde : histoire, technique et tradition.' },
       'pod-2': { title: 'Ouvrir une pizzeria avec un petit budget', guest: 'Marco raconte ses erreurs et ses réussites', desc: 'Erreurs, réussites et chiffres réels d’une première année.' },
       'pod-3': { title: 'Levain : patience et caractère', guest: 'Marco présente Carmela, son levain', desc: 'Comment prendre soin de ton levain et pourquoi il change le goût.' },
       'pod-4': { title: 'La pizza sur les îles', guest: 'Marco revient des Canaries', desc: 'Produits locaux, tourisme et communauté pizza insulaire.' },
