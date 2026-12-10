@@ -43,7 +43,7 @@ export default {
     tagline: 'Conversations, pizza culture and the stories behind every oven.',
     episodes: {
       'pod-0': { title: 'Podcast preview', guest: 'Real audio', desc: 'A taste of how the community podcast will sound (in Spanish).' },
-      'pod-1': { title: 'The origins of Neapolitan pizza', guest: 'Lucía and Marco open the season', desc: 'From Naples to the world: history, technique and tradition.' },
+      'pod-1': { title: 'There is no single pizza: pizza is a world', guest: 'Lucía and Marco open the season', desc: 'From Naples to the world: history, technique and tradition.' },
       'pod-2': { title: 'Opening a pizzeria on a small budget', guest: 'Marco shares his mistakes and wins', desc: 'Mistakes, wins and real numbers from a first year.' },
       'pod-3': { title: 'Sourdough: patience and character', guest: 'Marco introduces Carmela, his starter', desc: 'How to look after your starter and why it changes the flavour.' },
       'pod-4': { title: 'Pizza on the islands', guest: 'Marco is back from the Canaries', desc: 'Local produce, tourism and the island pizza community.' },

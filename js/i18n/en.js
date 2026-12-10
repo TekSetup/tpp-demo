@@ -203,7 +203,7 @@ export default {
     alreadyDone: 'You already completed it, so it gives no extra points.',
     realNote: 'Real podcast audio.',
     mediaNote: 'Simulated player. Content runs faster for the demo.',
-    podcastIntro: 'Conversations, pizza culture and the stories behind every oven.',
+    podcastIntro: 'Conversations, pizza culture and the stories behind every oven. Episodes in Spanish.',
     lessonsOpen: 'See lessons', lessonsClose: 'Hide lessons',
     progressLabel: 'Playback progress',
   },

@@ -4,7 +4,7 @@
 // a test fails when they are out of date with the files on disk.
 
 // <generated>
-const VERSION = '9f5b15a503e4';
+const VERSION = '369d38576aef';
 const FILES = [
   'assets/audio/podcast-piloto.mp3',
   'assets/fonts/fraunces-latin-full-italic.woff2',
@@ -95,6 +95,9 @@ const FILES = [
 // </generated>
 
 const CACHE = `tpp-mockup-${VERSION}`;
+// Podcast episodes (.m4a, several MB each) are not precached: each is saved the first time it is played,
+// in its own cache that survives new versions of the demo.
+const AUDIO = 'tpp-audio-v1';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', ...FILES])).then(() => self.skipWaiting()));
@@ -113,9 +116,20 @@ self.addEventListener('fetch', (e) => {
   e.respondWith(
     caches.match(req, { ignoreSearch: req.mode === 'navigate' })
       .then((hit) => hit || (req.mode === 'navigate' ? caches.match('./') : null))
+      .then((hit) => hit || (isEpisode(req) ? saveEpisode(req) : null))
       .then((hit) => (hit ? ranged(req, hit) : fetch(req))),
   );
 });
+
+const isEpisode = (req) => new URL(req.url).pathname.endsWith('.m4a');
+
+// Download the whole file once (the player only asks for byte ranges), keep it, then answer the range.
+async function saveEpisode(req) {
+  const res = await fetch(req.url);
+  if (!res.ok) return null;
+  await (await caches.open(AUDIO)).put(req.url, res.clone());
+  return res;
+}
 
 // Audio players ask for byte ranges (to seek); Safari needs a 206 answer or it will not play offline.
 async function ranged(req, res) {

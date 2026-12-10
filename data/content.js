@@ -23,13 +23,13 @@ export const podcast = {
   name: 'TuttiPerLaPizza The Podcast',
   tagline: 'Conversaciones, cultura pizzera y las historias detrás de cada horno.',
   episodes: [
-    // A real audio clip from the client (src): it plays for real. The rest are simulated.
+    // Real episodes (AI-produced from the scripts, in Spanish), in the order of the season. pod-0 is the client's preview.
     { id: 'pod-0', title: 'Avance del podcast', guest: 'Audio real', seconds: 27, src: 'assets/audio/podcast-piloto.mp3', desc: 'Un adelanto de cómo sonará el podcast de la comunidad.' },
-    { id: 'pod-1', title: 'El origen de la pizza napolitana', guest: 'Lucía y Marco abren la temporada', minutes: 32, desc: 'De Nápoles al mundo: historia, técnica y tradición.' },
-    { id: 'pod-2', title: 'Abrir una pizzería con poco presupuesto', guest: 'Marco cuenta sus errores y aciertos', minutes: 41, desc: 'Errores, aciertos y números reales de un primer año.' },
-    { id: 'pod-3', title: 'Masa madre: paciencia y carácter', guest: 'Marco presenta a Carmela, su masa madre', minutes: 28, desc: 'Cómo cuidar tu masa madre y por qué cambia el sabor.' },
-    { id: 'pod-4', title: 'Pizza en las islas', guest: 'Marco vuelve de Canarias', minutes: 36, desc: 'Producto local, turismo y comunidad pizzera isleña.' },
-    { id: 'pod-5', title: 'Sin gluten, sin renunciar al sabor', guest: 'Pizza para todos', minutes: 30, desc: 'Qué harinas funcionan y cómo evitar contaminación cruzada.' },
-    { id: 'pod-6', title: 'Campeonatos de pizza: detrás del telón', guest: 'Marco, desde dentro de la competición', minutes: 45, desc: 'Cómo se juzga una pizza y qué se vive en un campeonato.' },
+    { id: 'pod-1', title: 'La pizza no es una sola: es un mundo', guest: 'Lucía y Marco abren la temporada', seconds: 355, src: 'assets/audio/ep01-la-pizza-es-un-mundo.m4a', desc: 'De Nápoles al mundo: historia, técnica y tradición.' },
+    { id: 'pod-3', title: 'Masa madre: paciencia y carácter', guest: 'Marco presenta a Carmela, su masa madre', seconds: 332, src: 'assets/audio/ep02-masa-madre.m4a', desc: 'Cómo cuidar tu masa madre y por qué cambia el sabor.' },
+    { id: 'pod-4', title: 'Pizza en las islas', guest: 'Marco vuelve de Canarias', seconds: 429, src: 'assets/audio/ep03-pizza-en-las-islas.m4a', desc: 'Producto local, turismo y comunidad pizzera isleña.' },
+    { id: 'pod-5', title: 'Sin gluten, sin renunciar al sabor', guest: 'Pizza para todos', seconds: 279, src: 'assets/audio/ep04-sin-gluten.m4a', desc: 'Qué harinas funcionan y cómo evitar contaminación cruzada.' },
+    { id: 'pod-6', title: 'Campeonatos de pizza: detrás del telón', guest: 'Marco, desde dentro de la competición', seconds: 333, src: 'assets/audio/ep05-campeonatos.m4a', desc: 'Cómo se juzga una pizza y qué se vive en un campeonato.' },
+    { id: 'pod-2', title: 'Abrir una pizzería con poco presupuesto', guest: 'Marco cuenta sus errores y aciertos', seconds: 362, src: 'assets/audio/ep06-abrir-una-pizzeria.m4a', desc: 'Errores, aciertos y números reales de un primer año.' },
   ],
 };
