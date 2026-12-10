@@ -201,6 +201,7 @@ export default {
     playing: 'Lecture en cours', ready: 'Prêt à lire',
     completedMsg: 'Contenu terminé.',
     alreadyDone: 'Tu l’as déjà terminé, il ne donne donc pas de points en plus.',
+    realNote: 'Audio réel du podcast.',
     mediaNote: 'Lecteur simulé. Le contenu avance plus vite pour la démo.',
     podcastIntro: 'Interviews, culture pizza et les histoires derrière chaque four.',
     lessonsOpen: 'Voir les leçons', lessonsClose: 'Masquer les leçons',

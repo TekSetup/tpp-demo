@@ -10,7 +10,7 @@ Use this path to show the client everything that matters. Start from a fresh sta
 5. **Pizzería detail.** Open **Forno Lavapiés**. Tap the heart (favorite). Open **Fotos** and **Reseñas**.
 6. **Review = points.** Tap **Escribir reseña**, pick stars, write 10+ characters, publish. Toast shows **+20 puntos**. Then **Hice check-in** for **+10**.
 7. **Recommend.** Back on Discover, tap **Recomendar**. Send a pizzería from another city. It shows "En validación", then about 6 seconds later a toast confirms **+25 puntos**.
-8. **Learn.** Aprender, then Podcast. Open an episode, tap **Reproducir** (or **Saltar al final**). Complete 5 episodes to hit the **50 point cap** and see the friendly message.
+8. **Learn.** Aprender, then Podcast. The first episode, **Avance del podcast**, is real audio from the client: it plays for real, also offline. The others are simulated: open one, tap **Reproducir** (or **Saltar al final**). Complete 5 episodes to hit the **50 point cap** and see the friendly message.
 9. **Jobs.** Empleo, filter by "Pizzaiolo", open a vacancy, **Solicitar este empleo**. Show the job-alert switch.
 10. **My TPP.** The core screen: balance, level progress, caps per activity, then **Premios**, then **Canjear** a discount and show the code. Check **Historial**.
 11. **Level up.** Profile, then "Añadir 100 puntos de prueba" a couple of times to cross Plata (150) and Oro (400). Show the level-up celebration and the locked rewards that open up.

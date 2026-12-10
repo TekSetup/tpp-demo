@@ -42,6 +42,7 @@ export default {
   podcast: {
     tagline: 'Interviste, cultura della pizza e le storie dietro ogni forno.',
     episodes: {
+      'pod-0': { title: 'Anteprima del podcast', guest: 'Audio reale', desc: 'Un assaggio di come suonerà il podcast della community (in spagnolo).' },
       'pod-1': { title: 'Le origini della pizza napoletana', guest: 'Con una maestra pizzaiola', desc: 'Da Napoli al mondo: storia, tecnica e tradizione.' },
       'pod-2': { title: 'Aprire una pizzeria con poco budget', guest: 'Con un imprenditore di Madrid', desc: 'Errori, successi e numeri reali di un primo anno.' },
       'pod-3': { title: 'Lievito madre: pazienza e carattere', guest: 'Con un panettiere artigiano', desc: 'Come curare il tuo lievito madre e perché cambia il sapore.' },

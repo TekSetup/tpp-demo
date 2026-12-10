@@ -8,6 +8,7 @@
 | Logo | `assets/logo/logo-color.png`, a transparent cut-out of the client's full-color logo, wired in `logo()` in `js/ui.js` | Client trademark, used with permission for this demo |
 | Fonts | Fraunces and Inter, self-hosted in `assets/fonts/` (latin subset, from the Fontsource npm packages). License texts: `assets/fonts/OFL-*.txt` | SIL Open Font License 1.1 |
 | App icons | `assets/logo/icon-*.png` and `apple-touch-icon.png`, generated from `logo-color.png` on the cream background | Client trademark, used with permission for this demo |
+| Podcast preview | `assets/audio/podcast-piloto.mp3` (27 s), the first episode in Aprender, Podcast | Supplied by the client for this demo |
 
 Add one row per image with source, author and license when a photo is added or replaced.
 

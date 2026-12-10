@@ -42,6 +42,7 @@ export default {
   podcast: {
     tagline: 'Interviews, pizza culture and the stories behind every oven.',
     episodes: {
+      'pod-0': { title: 'Podcast preview', guest: 'Real audio', desc: 'A taste of how the community podcast will sound (in Spanish).' },
       'pod-1': { title: 'The origins of Neapolitan pizza', guest: 'With a master pizzaiola', desc: 'From Naples to the world: history, technique and tradition.' },
       'pod-2': { title: 'Opening a pizzeria on a small budget', guest: 'With a Madrid entrepreneur', desc: 'Mistakes, wins and real numbers from a first year.' },
       'pod-3': { title: 'Sourdough: patience and character', guest: 'With an artisan baker', desc: 'How to look after your starter and why it changes the flavour.' },

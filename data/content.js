@@ -23,6 +23,8 @@ export const podcast = {
   name: 'TuttiPerLaPizza The Podcast',
   tagline: 'Entrevistas, cultura pizzera y las historias detrás de cada horno.',
   episodes: [
+    // A real audio clip from the client (src): it plays for real. The rest are simulated.
+    { id: 'pod-0', title: 'Avance del podcast', guest: 'Audio real', seconds: 27, src: 'assets/audio/podcast-piloto.mp3', desc: 'Un adelanto de cómo sonará el podcast de la comunidad.' },
     { id: 'pod-1', title: 'El origen de la pizza napolitana', guest: 'Con una maestra pizzaiola', minutes: 32, desc: 'De Nápoles al mundo: historia, técnica y tradición.' },
     { id: 'pod-2', title: 'Abrir una pizzería con poco presupuesto', guest: 'Con un emprendedor madrileño', minutes: 41, desc: 'Errores, aciertos y números reales de un primer año.' },
     { id: 'pod-3', title: 'Masa madre: paciencia y carácter', guest: 'Con un panadero artesano', minutes: 28, desc: 'Cómo cuidar tu masa madre y por qué cambia el sabor.' },
