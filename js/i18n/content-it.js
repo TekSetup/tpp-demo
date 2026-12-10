@@ -73,4 +73,16 @@ export default {
     'rw-5': { title: 'Biglietto PizzaFest', desc: 'Ingresso generale con degustazione inclusa.' },
     'rw-6': { title: 'Cena per due', desc: 'Menu degustazione per due persone. Solo livello Oro.' },
   },
+  products: {
+    'p-1': { name: 'Forno a legna napoletano Ø 120 cm', desc: 'Cupola in mattoni refrattari e platea in biscotto. Raggiunge 485 °C e cuoce una pizza in 90 secondi.', specs: ['Capacità: 6 pizze da 30 cm', 'Temperatura massima: 485 °C', 'Peso: 1.800 kg', 'Montaggio incluso nella penisola iberica'] },
+    'p-2': { name: 'Forno elettrico a 2 camere', desc: 'Due camere indipendenti con pietra refrattaria. Ideale per locali senza canna fumaria.', specs: ['Capacità: 2 × 4 pizze da 30 cm', 'Fino a 500 °C', 'Trifase 400 V, 12 kW', 'Certificazione CE'] },
+    'p-3': { name: 'Forno a gas con platea rotante', desc: 'La platea gira da sola per una cottura uniforme senza spostare la pizza con la pala.', specs: ['Capacità: 5 pizze da 30 cm', 'Metano o propano', 'Consumo: 3,2 kg/h', 'Certificazione CE'] },
+    'p-4': { name: 'Cartone pizza kraft 33 cm', desc: 'Cartone microonda con aerazione laterale e il tuo logo stampato a un colore.', specs: ['Misura: 33 × 33 × 4 cm', 'Logo personalizzato da 2.000 pezzi', 'Cartone riciclato', 'Consegnato piegato'] },
+    'p-5': { name: 'Scatola compostabile in canna da zucchero 40 cm', desc: 'Realizzata con bagassa di canna. Resiste all’umidità senza plastica né cartone plastificato.', specs: ['Misura: 40 × 40 × 4,5 cm', 'Compostabile in 90 giorni', 'Senza plastica', 'Adatta a riscaldare in forno'] },
+    'p-6': { name: 'Farina tipo 00 per pizza napoletana', desc: 'Farina di media forza per lievitazioni da 24 a 48 ore. Impasto elastico e cornicione alveolato.', specs: ['Sacco da 25 kg', 'Forza: W 280–300', 'Proteine: 12,5%', 'Da consumarsi entro 12 mesi'] },
+    'p-7': { name: 'Pomodoro pelato San Marzano DOP', desc: 'Pomodoro dell’Agro Sarnese-Nocerino, pelato e confezionato nel suo succo.', specs: ['Cartone da 6 latte da 2,5 kg', 'Denominazione di origine protetta', 'Senza conservanti', 'Raccolto 2026'] },
+    'p-8': { name: 'Distributore automatico di pizza 24 h', desc: 'Impasta, condisce e cuoce una pizza in 3 minuti. Per stazioni, campus e hotel.', specs: ['Capacità: 100 pizze per carico', 'Forno a infrarossi integrato', 'Pagamento con carta, smartphone e contanti', 'Controllo remoto di vendite e scorte'] },
+    'p-9': { name: 'Impastatrice a spirale 20 kg', desc: 'Spirale e vasca in acciaio inox, con due velocità e timer.', specs: ['Capacità d’impasto: 20 kg', 'Due velocità', 'Monofase 230 V', 'Certificazione CE'] },
+    'p-10': { name: 'Pala forata in alluminio 33 cm', desc: 'I fori eliminano la farina in eccesso prima di infornare. Leggera e con manico lungo.', specs: ['Pala da 33 cm', 'Manico da 150 cm', 'Alluminio anodizzato', 'Peso: 900 g'] },
+  },
 };

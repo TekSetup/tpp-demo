@@ -2,9 +2,9 @@
 
 import { s } from '../strings.js';
 import { navigate } from '../router.js';
-import { get, addReferral, earn, patch } from '../state.js';
+import { addReferral, earn, patch } from '../state.js';
 import { CITIES, POINTS } from '../../data/config.js';
-import { $, esc, icon, header, field, fieldError, requireAuth, pointsPill, notifyEarn } from '../ui.js';
+import { $, esc, icon, header, field, fieldError, requireAuth, pointsPill } from '../ui.js';
 
 export function render(el) {
   const r = s.reco;

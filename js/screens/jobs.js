@@ -1,7 +1,7 @@
 // Jobs board: filters, newsletter opt-in, detail and apply flow (one application per vacancy).
 
 import { s } from '../strings.js';
-import { navigate, back } from '../router.js';
+import { navigate } from '../router.js';
 import { get, patch, hasApplied, applyJob, earn } from '../state.js';
 import { jobs, roles } from '../../data/jobs.js';
 import { CITIES } from '../../data/config.js';

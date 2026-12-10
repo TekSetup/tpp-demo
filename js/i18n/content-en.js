@@ -73,4 +73,16 @@ export default {
     'rw-5': { title: 'PizzaFest ticket', desc: 'General admission with tasting included.' },
     'rw-6': { title: 'Dinner for two', desc: 'Tasting menu for two people. Gold level only.' },
   },
+  products: {
+    'p-1': { name: 'Neapolitan wood-fired oven, Ø 120 cm', desc: 'Refractory brick dome and biscotto floor. Reaches 485 °C and bakes a pizza in 90 seconds.', specs: ['Capacity: 6 pizzas of 30 cm', 'Maximum temperature: 485 °C', 'Weight: 1,800 kg', 'Installation included on the mainland'] },
+    'p-2': { name: 'Electric oven with 2 decks', desc: 'Two independent decks with refractory stone. Ideal for venues without a flue.', specs: ['Capacity: 2 × 4 pizzas of 30 cm', 'Up to 500 °C', 'Three-phase 400 V, 12 kW', 'CE certified'] },
+    'p-3': { name: 'Gas oven with rotating floor', desc: 'The floor turns by itself for an even bake without moving the pizza with the peel.', specs: ['Capacity: 5 pizzas of 30 cm', 'Natural gas or propane', 'Consumption: 3.2 kg/h', 'CE certified'] },
+    'p-4': { name: 'Kraft pizza box, 33 cm', desc: 'Micro-flute board with side vents and your logo printed in one colour.', specs: ['Size: 33 × 33 × 4 cm', 'Custom logo from 2,000 units', 'Recycled board', 'Delivered flat'] },
+    'p-5': { name: 'Compostable sugarcane box, 40 cm', desc: 'Made from sugarcane bagasse. Handles moisture with no plastic or laminated board.', specs: ['Size: 40 × 40 × 4.5 cm', 'Compostable in 90 days', 'Plastic free', 'Safe for reheating in the oven'] },
+    'p-6': { name: 'Type 00 flour for Neapolitan pizza', desc: 'Medium-strength flour for 24 to 48 hour fermentations. Elastic dough and an airy crust.', specs: ['25 kg sack', 'Strength: W 280–300', 'Protein: 12.5%', 'Best before: 12 months'] },
+    'p-7': { name: 'San Marzano PDO peeled tomatoes', desc: 'Tomatoes from the Agro Sarnese-Nocerino, peeled and packed in their juice.', specs: ['Case of 6 × 2.5 kg tins', 'Protected designation of origin', 'No preservatives', '2026 harvest'] },
+    'p-8': { name: '24-hour pizza vending machine', desc: 'Kneads, tops and bakes a pizza in 3 minutes. For stations, campuses and hotels.', specs: ['Capacity: 100 pizzas per load', 'Built-in infrared oven', 'Card, mobile and cash payment', 'Remote sales and stock monitoring'] },
+    'p-9': { name: 'Spiral mixer, 20 kg', desc: 'Stainless steel spiral and bowl, with two speeds and a timer.', specs: ['Dough capacity: 20 kg', 'Two speeds', 'Single-phase 230 V', 'CE certified'] },
+    'p-10': { name: 'Perforated aluminium peel, 33 cm', desc: 'The holes shake off excess flour before baking. Light, with a long handle.', specs: ['33 cm blade', '150 cm handle', 'Anodised aluminium', 'Weight: 900 g'] },
+  },
 };

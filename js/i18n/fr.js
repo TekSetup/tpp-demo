@@ -1,6 +1,7 @@
 // Français. Same shape as es.js.
 
 const nf = (n) => n.toLocaleString('fr-FR');
+const eur = (n) => n.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR', minimumFractionDigits: n < 100 ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0 });
 
 export default {
   lang: 'fr', locale: 'fr-FR',
@@ -271,7 +272,85 @@ export default {
     resetConfirmText: 'Ta session, tes points, tes favoris et tes avis de cette démo seront supprimés.', resetOk: 'Démo réinitialisée.',
     logout: 'Se déconnecter', logoutToast: 'Tu t’es déconnecté.',
     guest: { title: 'Tu explores en invité', text: 'Crée ton compte pour enregistrer des favoris, gagner des points et plus encore.', cta: 'Créer un compte' },
+    install: {
+      title: 'Installer l’app',
+      text: 'Ajoutez-la à l’écran d’accueil : elle s’ouvre en plein écran et fonctionne hors ligne.',
+      ios: 'iPhone : ouvrez cette page dans Safari, touchez Partager puis « Sur l’écran d’accueil ».',
+      android: 'Android : ouvrez le menu de Chrome et touchez « Installer l’application » ou « Ajouter à l’écran d’accueil ».',
+      installed: 'Vous l’utilisez déjà comme app installée. Elle fonctionne hors ligne.',
+      cta: 'Installer sur cet appareil',
+    },
     contact: 'Contact',
     version: 'TPP Mockup · Phase 1',
+  },
+
+  biz: {
+    preview: 'Aperçu · Bientôt disponible.',
+    previewNote: 'Écrans d’exemple d’une étape future, avec des données fictives.',
+    promo: { title: 'TPP Business', text: 'Comment TPP va grandir : pizzerias et fournisseurs.' },
+    hub: {
+      title: 'TPP Business',
+      eyebrow: 'Au-delà de la communauté',
+      headline: 'Des Pizza Lovers à toute la filière de la pizza',
+      lead: 'La communauté est la première étape. Ensuite, TPP relie les pizzerias à leurs clients et aux fournisseurs du groupe.',
+      pillars: {
+        pizzeria: { title: 'Pour les pizzerias', text: 'Gérez votre fiche, répondez aux avis, lancez des promotions et mesurez votre visibilité.', cta: 'Voir le tableau de bord exemple' },
+        suppliers: { title: 'Fournisseurs', text: 'Fours, emballages, ingrédients et distributeurs, importés de Chine, d’Italie et d’Amérique du Sud.', cta: 'Voir le catalogue' },
+        coin: { title: 'Pizza Coin', text: 'Les points de la communauté, convertibles en jeton numérique.', cta: 'En attente d’étude juridique (MiCA)' },
+      },
+      roadmapTitle: 'Feuille de route',
+      roadmap: [
+        { when: 'Maintenant', title: 'Communauté Pizza Lovers', text: 'Découvrir des pizzerias, avis, points et niveaux.' },
+        { when: 'Étape 2', title: 'Lancement public', text: 'App Store et Google Play, réductions, contenus et emploi.' },
+        { when: 'Ensuite', title: 'Pizzerias et fournisseurs', text: 'Comptes pour les pizzerias et marketplace avec les fournisseurs du groupe.' },
+        { when: 'Avenir', title: 'Pizza Coin et expansion', text: 'Jeton numérique, programme d’ambassadeurs et nouveaux pays.' },
+      ],
+      networkTitle: 'Le réseau du groupe',
+      network: [
+        { label: 'Entrepôts', value: 'Madrid, Barcelone et Tenerife' },
+        { label: 'Importation', value: 'Chine et Amérique du Sud' },
+        { label: 'Communauté depuis', value: '2017, Championnat de pizza' },
+        { label: 'Marchés', value: 'Espagne, États-Unis et Chine' },
+      ],
+    },
+    pz: {
+      title: 'Tableau de bord pizzeria',
+      period: '7 derniers jours',
+      kpi: { views: 'Vues de la fiche', favs: 'En favoris', reviews: 'Nouveaux avis', rating: 'Note moyenne', referrals: 'Par recommandation', redeemed: 'Récompenses utilisées' },
+      vsPrev: (n) => `+${n} % vs semaine précédente`,
+      stable: 'Stable',
+      chartTitle: 'Vues de votre fiche par semaine',
+      chartLabel: (w, n) => `Semaine ${w} : ${nf(n)} vues`,
+      weekShort: (w) => `S${w}`,
+      reviewsTitle: 'Derniers avis',
+      reply: 'Répondre', replyPh: 'Merci de votre visite ! Nous sommes ravis que…', replySend: 'Publier la réponse',
+      replied: 'Répondu', repliedToast: 'Réponse publiée (simulé).', errReply: 'Écrivez au moins 10 caractères.',
+      promosTitle: 'Vos promotions',
+      promos: ['Margherita 2 pour 1 le mardi', 'Dessert offert aux clients niveau Or', 'Happy hour de 19 h à 20 h'],
+      promoOn: 'Promotion activée (simulé).', promoOff: 'Promotion en pause.',
+      newPromo: 'Créer une promotion', newPromoToast: 'Disponible dans la version pour pizzerias.',
+    },
+    sup: {
+      title: 'Fournisseurs',
+      lead: 'Tout ce dont une pizzeria a besoin, expédié depuis les entrepôts du groupe.',
+      catLabel: 'Catégories',
+      cats: { all: 'Tout', ovens: 'Fours', packaging: 'Emballages', ingredients: 'Ingrédients', vending: 'Distributeurs', equipment: 'Équipement' },
+      origins: { china: 'Chine', italy: 'Italie', latam: 'Amérique du Sud', spain: 'Espagne' },
+      units: { unit: 'unité', sack: 'sac', box: 'carton' },
+      count: (n) => `${n} ${n === 1 ? 'produit' : 'produits'}`,
+      eur,
+      per: (p, u) => `${eur(p)} / ${u}`,
+      moqShort: (n) => `minimum ${nf(n)}`,
+      moqN: (n, u) => `${nf(n)} × ${u}`,
+      leadN: (d) => `${d} jours`,
+      supplier: 'Fournisseur', price: 'Prix', origin: 'Origine', warehouse: 'Expédié depuis', moq: 'Commande minimum', leadTime: 'Délai de livraison',
+      specs: 'Caractéristiques',
+      qty: 'Quantité', less: 'Moins', more: 'Plus', total: 'Total estimé',
+      quote: 'Demander un devis', quoteTitle: 'Demander un devis',
+      business: 'Nom de votre pizzeria', contact: 'E-mail ou mobile', notes: 'Commentaires (facultatif)', send: 'Envoyer la demande',
+      errBusiness: 'Indiquez le nom de votre pizzeria.', errContact: 'Indiquez un e-mail ou un mobile de contact.',
+      sent: (sup) => `Demande envoyée à ${sup} (simulé).`,
+      vatNote: 'Prix indicatifs, hors TVA. Données d’exemple.',
+    },
   },
 };

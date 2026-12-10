@@ -2,7 +2,7 @@
 
 import { s } from '../strings.js';
 import { navigate } from '../router.js';
-import { get, isFavorite, toggleFavorite, reviewsFor, addReview, earn, hasCheckedIn, checkIn } from '../state.js';
+import { isFavorite, toggleFavorite, reviewsFor, addReview, earn, hasCheckedIn, checkIn } from '../state.js';
 import { places } from '../../data/places.js';
 import { galleryOf } from '../../data/photos.js';
 import { $, $$, esc, icon, ratingRow, stars, placePhoto, toast, openSheet, requireAuth, notifyEarn, fmtDate, field, fieldError, emptyState } from '../ui.js';

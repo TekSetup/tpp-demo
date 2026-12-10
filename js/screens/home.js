@@ -88,6 +88,7 @@ export function render(el) {
       <div class="promos">
         <a class="promo promo--events" href="#/events">${icon('calendar', { size: 28 })}<div><h3 class="h3">${esc(s.home.events.title)}</h3><p class="small">${esc(s.home.events.text)}</p></div>${icon('chevron-right')}</a>
         <a class="promo promo--reco" href="#/recommend">${icon('sparkle', { size: 28 })}<div><h3 class="h3">${esc(s.home.reco.title)}</h3><p class="small">${esc(s.home.reco.text)}</p></div>${icon('chevron-right')}</a>
+        <a class="promo promo--biz" href="#/business">${icon('store', { size: 28 })}<div><h3 class="h3">${esc(s.biz.promo.title)}</h3><p class="small">${esc(s.biz.promo.text)}</p></div>${icon('chevron-right')}</a>
       </div>
     </div>`;
 

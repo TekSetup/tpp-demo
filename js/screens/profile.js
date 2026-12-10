@@ -2,14 +2,28 @@
 
 import { s } from '../strings.js';
 import { navigate } from '../router.js';
-import { get, patch, setTheme, setCity, signOut, reset, demoBonus, reviewsFor } from '../state.js';
+import { get, patch, setTheme, setCity, signOut, reset, demoBonus } from '../state.js';
 import { LANGS, setLang } from '../lang.js';
+import { isStandalone, canPrompt, promptInstall, onInstallChange } from '../pwa.js';
 import { places } from '../../data/places.js';
 import { jobs } from '../../data/jobs.js';
 import { CITIES, DEMO_BONUS } from '../../data/config.js';
 import { $, $$, esc, icon, header, toast, openSheet, openLevelUp, applyTheme, emptyState, stars, fmtDate, placePhoto } from '../ui.js';
 
 const sw = (id, label, on) => `<div class="switch-row"><b id="${id}-l">${esc(label)}</b><button class="switch" type="button" role="switch" id="${id}" aria-checked="${on}" aria-labelledby="${id}-l"><span></span></button></div>`;
+
+function installCard() {
+  const t = s.profile.install;
+  if (isStandalone()) return `<p class="row">${icon('check-circle', { size: 20 })}<span>${esc(t.installed)}</span></p>`;
+  return `<p class="row small">${icon('smartphone', { size: 20 })}<span>${esc(t.text)}</span></p>
+    ${canPrompt() ? `<button class="btn btn--primary btn--block" type="button" id="install-btn">${esc(t.cta)}</button>` : `<ul class="perk-list"><li>${icon('check', { size: 16 })}${esc(t.ios)}</li><li>${icon('check', { size: 16 })}${esc(t.android)}</li></ul>`}`;
+}
+
+let installHooked = false;
+function bindInstall(box) {
+  const btn = box && $('#install-btn', box);
+  if (btn) btn.addEventListener('click', () => promptInstall());
+}
 
 export function render(el) {
   const st = get();
@@ -41,6 +55,11 @@ export function render(el) {
         </div>
         <button class="btn btn--secondary btn--block" type="button" id="tour">${icon('compass', { size: 20 })}${esc(t.replayTour)}</button>
         <div class="field"><label class="label" for="lang">${esc(t.language)}</label><select class="input" id="lang">${LANGS.map((l) => `<option value="${l.code}" lang="${l.code}" ${l.code === s.lang ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}</select></div>
+      </section>
+
+      <section class="stack"><h2 class="h2">${esc(t.install.title)}</h2>
+        <div class="card stack" id="install">${installCard()}</div>
+        <a class="promo promo--biz" href="#/business">${icon('store', { size: 28 })}<div><h3 class="h3">${esc(s.biz.promo.title)}</h3><p class="small">${esc(s.biz.promo.text)}</p></div>${icon('chevron-right')}</a>
       </section>
 
       <section class="stack"><h2 class="h2">${esc(t.notifs)}</h2>
@@ -82,6 +101,12 @@ export function render(el) {
     patch((x) => { x.notifs[key] = on; });
     e.currentTarget.setAttribute('aria-checked', String(on));
   }));
+
+  bindInstall($('#install', el));
+  if (!installHooked) {
+    installHooked = true;   // the install prompt can arrive after Profile is on screen: repaint just that card
+    onInstallChange(() => { const box = $('#install'); if (box) { box.innerHTML = installCard(); bindInstall(box); } });
+  }
 
   $('#lang', el).addEventListener('change', (e) => setLang(e.target.value));
   $('#tour', el).addEventListener('click', () => { patch((x) => { x.tourSeen = false; }); navigate('/home'); });

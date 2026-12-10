@@ -6,6 +6,7 @@ import { get, settle, levelInfo } from './state.js';
 import { $, $$, icon, toast, closeAll, applyTheme, openLevelUp, esc } from './ui.js';
 import { maybeStartTour } from './tour.js';
 import { setLang, onLangChange } from './lang.js';
+import { initPwa } from './pwa.js';
 
 import { render as welcome } from './screens/welcome.js';
 import { render as signup } from './screens/signup.js';
@@ -19,6 +20,7 @@ import { render as learn } from './screens/learn.js';
 import { render as jobs, renderDetail as job } from './screens/jobs.js';
 import { render as events, renderDetail as event } from './screens/events.js';
 import { render as profile } from './screens/profile.js';
+import { render as business, renderPizzeria, renderSuppliers, renderProduct } from './screens/business.js';
 
 const TABS = [
   { id: 'discover', path: '/home', icon: 'compass' },
@@ -42,6 +44,10 @@ route('/job/:id', job, { tab: 'jobs' });
 route('/events', events, { tab: 'discover' });
 route('/event/:id', event, { tab: 'discover' });
 route('/profile', profile, { tab: 'profile' });
+route('/business', business, { tab: 'business' });
+route('/business/pizzeria', renderPizzeria, { tab: 'business' });
+route('/business/suppliers', renderSuppliers, { tab: 'business' });
+route('/business/product/:id', renderProduct, { tab: 'business' });
 
 hooks.guard((meta, path) => {
   const st = get();
@@ -103,3 +109,5 @@ setLang(get().lang, { persist: false, notify: false });
 applyChrome();
 settle();
 start($('#view'));
+
+initPwa();
